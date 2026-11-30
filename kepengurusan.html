@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KMPS - Komunitas Mahasiswa Polije Situbondo">
+
+    <title>Kepengurusan | KMPS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a class="brand" href="index.html">
+                <span class="logo-placeholder"><img src="gambar/logo.jpeg" alt="Logo KMPS"></span>
+                <span>
+                    KMPS
+                    <small>KOMUNITAS MAHASISWA POLIJE SITUBONDO</small>
+                </span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                aria-label="Buka menu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="kegiatan.html">Kegiatan</a>
+                <a class="active" href="kepengurusan.html">Kepengurusan</a>
+                <a href="divisi.html">Divisi</a>
+                <a href="faq.html">FAQ</a>
+                <a href="kontak.html">Kontak</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Konten Utama -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <div class="container">
+                <p class="eyebrow">STRUKTUR ORGANISASI</p>
+                <h1>Kepengurusan KMPS</h1>
+                <p>
+                    Susunan pengurus Komunitas Mahasiswa
+                    Polije Situbondo berdasarkan periode.
+                </p>
+            </div>
+        </section>
+
+        <!-- Struktur Kepengurusan -->
+        <section class="section container">
+
+            <div class="section-heading">
+                <h2>Struktur Pengurus</h2>
+                <p>
+                    Pilih tahun kepengurusan untuk melihat
+                    susunan pengurus pada setiap periode.
+                </p>
+            </div>
+
+            <!-- Dropdown Tahun -->
+            <div class="period-wrapper">
+
+                <details class="period-dropdown" id="periodDropdown">
+
+                    <summary>
+                        <span>
+                            <span class="period-label">TAHUN KEPENGURUSAN</span>
+                            <strong id="selectedPeriod">2026–2027</strong>
+                        </span>
+
+                        <span class="period-arrow">▼</span>
+                    </summary>
+
+                   <div class="period-options" id="periodOptions">
+
+    <button type="button" data-period="2026-2027">
+        2026–2027
+    </button>
+
+    <button type="button" data-period="2025-2026">
+        2025–2026
+    </button>
+
+</div>
+
+                </details>
+
+            </div>
+
+            <!-- Informasi Periode -->
+            <div class="period-heading">
+                <p class="eyebrow">PERIODE KEPENGURUSAN</p>
+                <h2 id="periodTitle">Kepengurusan 2026–2027</h2>
+            </div>
+
+            <!-- Daftar Pengurus Dinamis -->
+            <div
+                class="person-grid"
+                id="peopleGrid"
+                aria-live="polite"
+            >
+                <!-- Data pengurus ditampilkan melalui JavaScript -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+
+            <div>
+                <strong>KMPS</strong>
+                <p>Komunitas Mahasiswa Polije Situbondo</p>
+            </div>
+
+            <p>© <span data-year></span> KMPS</p>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
