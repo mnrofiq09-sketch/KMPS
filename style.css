@@ -949,3 +949,711 @@ body.theme-2026-2027 {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* MEMPERBESAR LOGO DI NAVBAR */
+.brand .logo-placeholder {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+}
+
+.brand .logo-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* MEMPERBESAR LOGO DI IDENTITAS KOMUNITAS */
+.info-panel .placeholder.logo .logo-placeholder {
+    width: 200px;
+    height: 200px;
+    border: none;
+    background: transparent;
+}
+
+.info-panel .placeholder.logo .logo-placeholder img {
+    width: 150%;
+    height: 150%;
+    object-fit: contain;
+}
+
+
+/* BACKGROUND CORAK KHAS SITUBONDO */
+.hero {
+    position: relative;
+    overflow: hidden;
+
+    background-color: #FFF9F1;
+    background-image:
+        repeating-radial-gradient(
+            circle at 0 100%,
+            transparent 0 18px,
+            rgba(122, 38, 63, 0.07) 19px 20px,
+            transparent 21px 38px
+        ),
+        repeating-radial-gradient(
+            circle at 100% 0,
+            transparent 0 18px,
+            rgba(74, 16, 37, 0.06) 19px 20px,
+            transparent 21px 38px
+        ),
+        linear-gradient(
+            120deg,
+            #FFFDF8,
+            #F3E4D8
+        );
+
+    background-size:
+        220px 220px,
+        250px 250px,
+        cover;
+}
+
+/* Ornamen tetap halus agar tulisan terbaca */
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =====================================
+   ORNAMEN KHAS SITUBONDO
+   BATIK PESISIR & INSPIRASI BALURAN
+===================================== */
+
+/* HEADER */
+.site-header {
+    position: sticky;
+    isolation: isolate;
+    background-color: #FFFDF8;
+    background-image:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0,
+            transparent 18px,
+            rgba(122, 38, 63, 0.045) 19px,
+            transparent 21px
+        ),
+        radial-gradient(
+            circle at 15px 15px,
+            rgba(122, 38, 63, 0.10) 2px,
+            transparent 3px
+        );
+    background-size: 38px 38px, 38px 38px;
+}
+
+/* GARIS ORNAMEN DI BAWAH HEADER */
+.site-header::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 7px;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #4A1025 0 5px,
+            #C9A9A0 5px 9px,
+            #FFFDF8 9px 13px
+        );
+}
+
+/* FOOTER */
+.footer {
+    position: relative;
+    overflow: hidden;
+    background-color: #F4EADF;
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            transparent 0,
+            transparent 20px,
+            rgba(74, 16, 37, 0.045) 21px,
+            transparent 23px
+        ),
+        radial-gradient(
+            circle at 15px 15px,
+            rgba(122, 38, 63, 0.10) 2px,
+            transparent 3px
+        );
+    background-size: 40px 40px, 40px 40px;
+}
+
+/* ORNAMEN DI ATAS FOOTER */
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 9px;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #4A1025 0 5px,
+            #C9A9A0 5px 9px,
+            #FFFDF8 9px 13px
+        );
+}
+
+/* JARAK ISI FOOTER DARI ORNAMEN */
+.footer-inner {
+    position: relative;
+    padding-top: 25px;
+}
+
+
+/* =====================================
+   CORAK SITUBONDO PADA HERO SECTION
+===================================== */
+
+.hero,
+.page-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background-color: #F3E7DC;
+
+    background-image:
+        radial-gradient(
+            circle at 15px 15px,
+            rgba(74, 16, 37, 0.12) 2px,
+            transparent 3px
+        ),
+        repeating-linear-gradient(
+            45deg,
+            transparent 0,
+            transparent 22px,
+            rgba(122, 38, 63, 0.055) 23px,
+            transparent 25px
+        ),
+        linear-gradient(
+            135deg,
+            #FFFDF8 0%,
+            #F3E7DC 100%
+        );
+
+    background-size:
+        38px 38px,
+        46px 46px,
+        cover;
+}
+
+/* ORNAMEN GELOMBANG DI BAGIAN BAWAH HERO */
+.hero::after,
+.page-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 12px;
+
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #4A1025 0 5px,
+            #C9A9A0 5px 10px,
+            #FFFDF8 10px 15px
+        );
+
+    opacity: 0.8;
+}
+
+/* ORNAMEN BULAT DI SISI KANAN HERO */
+.hero::before,
+.page-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 220px;
+    height: 220px;
+    right: -65px;
+    top: -85px;
+
+    border: 2px solid rgba(74, 16, 37, 0.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 15px rgba(122, 38, 63, 0.035),
+        0 0 0 32px rgba(122, 38, 63, 0.025);
+}
+
+/* PASTIKAN TEKS HERO TETAP TERLIHAT */
+.hero .container,
+.page-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* CORAK KHUSUS BACKGROUND KONTEN UTAMA */
+main {
+    position: relative;
+    isolation: isolate;
+    background-color: #FFFDF8;
+    background-image:
+        radial-gradient(
+            ellipse at center,
+            transparent 0 9px,
+            rgba(122, 38, 63, 0.07) 10px 11px,
+            transparent 12px
+        ),
+        repeating-linear-gradient(
+            135deg,
+            transparent 0 28px,
+            rgba(74, 16, 37, 0.035) 29px 31px,
+            transparent 32px 56px
+        );
+    background-size: 42px 42px, 56px 56px;
+}
+
+/* ORNAMEN DI SISI KONTEN */
+main::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background:
+        radial-gradient(
+            circle at 0 0,
+            rgba(122, 38, 63, 0.08),
+            transparent 180px
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            rgba(201, 169, 160, 0.15),
+            transparent 220px
+        );
+}
+
+
+/* MOTIF KHUSUS PROFIL ORGANISASI - INSPIRASI PESISIR SITUBONDO */
+
+.section.soft {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background-color: #F3E7DC;
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 0 100%,
+            transparent 0 22px,
+            rgba(74, 16, 37, 0.07) 23px 25px,
+            transparent 26px 43px
+        ),
+        repeating-linear-gradient(
+            120deg,
+            transparent 0 45px,
+            rgba(122, 38, 63, 0.035) 46px 48px,
+            transparent 49px 90px
+        );
+    background-size: 150px 100px, 90px 90px;
+}
+
+/* Ornamen gelombang bagian atas */
+.section.soft::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 18px;
+
+    background:
+        repeating-linear-gradient(
+            135deg,
+            #4A1025 0 6px,
+            #C9A9A0 6px 12px,
+            #FFFDF8 12px 18px
+        );
+}
+
+/* Ornamen lingkaran menyerupai karang */
+.section.soft::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -65px;
+    bottom: -90px;
+    width: 240px;
+    height: 240px;
+
+    border: 2px solid rgba(74, 16, 37, 0.12);
+    border-radius: 45% 55% 60% 40%;
+
+    box-shadow:
+        0 0 0 18px rgba(122, 38, 63, 0.035),
+        0 0 0 38px rgba(122, 38, 63, 0.025);
+}
+
+.section.soft .container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* MOTIF GELOMBANG KHUSUS HERO SECTION */
+.hero,
+.page-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background-color: #F3E7DC;
+    background-image:
+        linear-gradient(
+            135deg,
+            #FFFDF8 0%,
+            #F3E7DC 100%
+        );
+}
+
+/* Garis gelombang berlapis */
+.hero::before,
+.page-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -70px;
+    top: -100px;
+
+    width: 420px;
+    height: 300px;
+
+    border: 2px solid rgba(74, 16, 37, 0.12);
+    border-radius: 50%;
+
+    box-shadow:
+        0 18px 0 -2px rgba(122, 38, 63, 0.09),
+        0 36px 0 -4px rgba(122, 38, 63, 0.07),
+        0 54px 0 -6px rgba(122, 38, 63, 0.05),
+        0 72px 0 -8px rgba(122, 38, 63, 0.04);
+}
+
+/* Gelombang dekoratif bagian bawah */
+.hero::after,
+.page-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: -5%;
+    bottom: 0;
+    width: 110%;
+    height: 35px;
+
+    background:
+        repeating-radial-gradient(
+            ellipse at 50% 100%,
+            transparent 0 12px,
+            rgba(74, 16, 37, 0.15) 13px 15px,
+            transparent 16px 25px
+        );
+}
+
+.hero .container,
+.page-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* KOMINFO CARD BERJAJAR KE SAMPING */
+#peopleGrid .kominfo-card {
+    display: inline-flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Susunan khusus kartu KOMINFO */
+#peopleGrid:has(.kominfo-card) {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+}
+
+#peopleGrid .kominfo-card {
+    flex: 0 0 calc(25% - 15px);
+    max-width: calc(25% - 15px);
+}
+
+/* Tampilan tablet */
+@media (max-width: 900px) {
+    #peopleGrid .kominfo-card {
+        flex-basis: calc(50% - 10px);
+        max-width: calc(50% - 10px);
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 560px) {
+    #peopleGrid .kominfo-card {
+        flex-basis: calc(50% - 6px);
+        max-width: calc(50% - 6px);
+    }
+}
+
+
+
+/* PAKSA SEMUA DIVISI TERSUSUN HORIZONTAL */
+#peopleGrid {
+    display: block !important;
+    width: 100%;
+}
+
+#peopleGrid .division-section {
+    display: block;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+#peopleGrid .division-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 20px;
+    width: 100%;
+}
+
+#peopleGrid .division-grid .person-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    #peopleGrid .division-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+/* HP */
+@media (max-width: 560px) {
+    #peopleGrid .division-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+
+.order-container {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px;
+    background: var(--ivory, #f8f3e9);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.order-container h3 {
+    margin-bottom: 20px;
+}
+
+.order-container label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+}
+
+.order-container input,
+.order-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.order-container textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.order-container button {
+    width: 100%;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+
+.product-catalog {
+    padding: 45px 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e8dfd5;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.product-info strong {
+    display: block;
+    color: #701f32;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.product-info button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    background: #701f32;
+    color: white;
+    cursor: pointer;
+}
+
+.product-info button:hover {
+    background: #501525;
+}
+
+@media (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Jarak antarfitur */
+.product-catalog {
+    padding: 55px 0;
+}
+
+.order-container {
+    margin-top: 55px;
+    margin-bottom: 55px;
+}
+
+/* Garis dekoratif motif Situbondo */
+.situbondo-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 35px auto;
+    width: 100%;
+    max-width: 900px;
+}
+
+.situbondo-divider::before,
+.situbondo-divider::after {
+    content: "";
+    flex: 1;
+    height: 3px;
+    background: repeating-linear-gradient(
+        90deg,
+        #701f32 0px,
+        #701f32 9px,
+        #c7a66a 9px,
+        #c7a66a 14px,
+        transparent 14px,
+        transparent 20px
+    );
+}
+
+.situbondo-divider span {
+    color: #701f32;
+    font-size: 23px;
+    letter-spacing: 5px;
+    padding: 8px 15px;
+    border-top: 1px solid #c7a66a;
+    border-bottom: 1px solid #c7a66a;
+}
+
+/* Pemisah dan jarak pada layar HP */
+@media (max-width: 600px) {
+    .situbondo-divider {
+        margin: 25px auto;
+        gap: 8px;
+    }
+
+    .situbondo-divider span {
+        font-size: 17px;
+        letter-spacing: 2px;
+    }
+}
+
+/* Garis dekoratif Hero Toko KMPS */
+.situbondo-hero-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    max-width: 480px;
+    margin: 28px auto 0;
+}
+
+.situbondo-hero-divider span {
+    height: 2px;
+    flex: 1;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #701f32,
+        #c6a15b
+    );
+}
+
+.situbondo-hero-divider span:last-child {
+    background: linear-gradient(
+        to left,
+        transparent,
+        #701f32,
+        #c6a15b
+    );
+}
+
+.situbondo-hero-divider .motif {
+    color: #c6a15b;
+    font-size: 23px;
+    letter-spacing: 5px;
+    white-space: nowrap;
+}
+

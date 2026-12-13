@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KMPS - Komunitas Mahasiswa Polije Situbondo">
+
+    <title>Shop | KMPS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a class="brand" href="index.html">
+                <span class="logo-placeholder"><img src="gambar/logo.jpeg" alt="Logo KMPS"></span>
+                <span>
+                    KMPS
+                    <small>KOMUNITAS MAHASISWA POLIJE SITUBONDO</small>
+                </span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                aria-label="Buka menu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="kegiatan.html">Kegiatan</a>
+                <a href="kepengurusan.html">Kepengurusan</a>
+                    <a class="active" href="shop.html">Shop</a>
+                <a href="kontak.html">Kontak</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Konten Utama -->
+    <main>
+
+        <!-- Hero Section -->
+<section class="product-catalog">
+    <div class="section-heading">
+        <p class="eyebrow">KMPS SHOP</p>
+        <h2>Katalog Produk KMPS</h2>
+        <p>Temukan dan pesan produk resmi KMPS di sini.</p>
+    </div>
+    
+    <div class="situbondo-hero-divider">
+    <span></span>
+    <div class="motif">✦ ❖ ✦</div>
+    <span></span>
+</div>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="images/produk1.jpg" alt="Produk KMPS 1">
+            <div class="product-info">
+                <h3>Produk KMPS 1</h3>
+                <p>Deskripsi singkat produk KMPS.</p>
+                <strong>Rp0</strong>
+                <button type="button" onclick="pilihProduk('Produk KMPS 1')">
+                    Pesan Produk
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="images/produk2.jpg" alt="Produk KMPS 2">
+            <div class="product-info">
+                <h3>Produk KMPS 2</h3>
+                <p>Deskripsi singkat produk KMPS.</p>
+                <strong>Rp0</strong>
+                <button type="button" onclick="pilihProduk('Produk KMPS 2')">
+                    Pesan Produk
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="images/produk3.jpg" alt="Produk KMPS 3">
+            <div class="product-info">
+                <h3>Produk KMPS 3</h3>
+                <p>Deskripsi singkat produk KMPS.</p>
+                <strong>Rp0</strong>
+                <button type="button" onclick="pilihProduk('Produk KMPS 3')">
+                    Pesan Produk
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="images/produk4.jpg" alt="Produk KMPS 4">
+            <div class="product-info">
+                <h3>Produk KMPS 4</h3>
+                <p>Deskripsi singkat produk KMPS.</p>
+                <strong>Rp0</strong>
+                <button type="button" onclick="pilihProduk('Produk KMPS 4')">
+                    Pesan Produk
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div class="situbondo-divider">
+    <span>🐚 ✦ 🐚 ✦ 🐚</span>
+</div>
+
+    <div class="order-container">
+        <h3>Formulir Pemesanan</h3>
+
+        <form id="orderForm">
+            <label>Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+
+            <label>Nomor WhatsApp</label>
+            <input type="tel" id="nomor" placeholder="Contoh: 08xxxxxxxxxx" required>
+
+            <label>Nama Produk</label>
+            <input type="text" id="produk" placeholder="Masukkan produk yang ingin dipesan" required>
+
+            <label>Jumlah Pesanan</label>
+            <input type="number" id="jumlah" min="1" value="1" required>
+
+            <label>Alamat / Keterangan</label>
+            <textarea id="alamat" placeholder="Masukkan alamat atau catatan pesanan"></textarea>
+
+            <button type="submit" class="btn-primary">
+                Pesan Sekarang melalui WhatsApp
+            </button>
+        </form>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+
+            <div>
+                <strong>KMPS</strong>
+                <p>Komunitas Mahasiswa Polije Situbondo</p>
+            </div>
+
+            <p>© <span data-year></span> KMPS</p>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+
+<script>
+document.getElementById("orderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    // GANTI dengan nomor WhatsApp admin KMPS
+    const nomorAdmin = "628xxxxxxxxxx";
+
+    const nama = document.getElementById("nama").value;
+    const nomor = document.getElementById("nomor").value;
+    const produk = document.getElementById("produk").value;
+    const jumlah = document.getElementById("jumlah").value;
+    const alamat = document.getElementById("alamat").value;
+
+    const pesan =
+`Halo Admin KMPS, saya ingin memesan produk.
+
+Nama: ${nama}
+Nomor WhatsApp: ${nomor}
+Produk: ${produk}
+Jumlah: ${jumlah}
+Alamat/Keterangan: ${alamat}
+
+Mohon informasi lebih lanjut mengenai pesanan saya. Terima kasih.`;
+
+    if (nomorAdmin === "628xxxxxxxxxx") {
+        alert("Silakan masukkan nomor WhatsApp admin KMPS terlebih dahulu.");
+        return;
+    }
+
+    const url = "https://wa.me/" + nomorAdmin +
+        "?text=" + encodeURIComponent(pesan);
+
+    window.open(url, "_blank");
+});
+
+
+function pilihProduk(namaProduk) {
+    document.getElementById("produk").value = namaProduk;
+
+    document.querySelector(".order-container").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
